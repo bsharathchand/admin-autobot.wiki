@@ -1,1 +1,1 @@
-A product of novicehacks.com
+A product of &copy; novicehacks
