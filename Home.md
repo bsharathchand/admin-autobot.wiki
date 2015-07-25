@@ -15,7 +15,7 @@ It is a simple and configurable solution for executing Shell commands on [Unix|L
 It logs all the console output from all these servers in a temporary log file, along with the timestamp of execution of those commands on these servers. Either you can use this temporary log file for creating your own reports; or use the helper reporting module, and customize reports. 
 
 ###What next
-You can either check our [usage guide]() for configuring and using this service as an end user or check our [developer guide]() for understanding on customizing the logging and reporting modules for fit your needs. 
+You can either check our [usage guide](../Usage-Guide) for configuring and using this service as an end user or check our [developer guide](../Developer-Guide) for understanding on customizing the logging and reporting modules for fit your needs. 
 
 ###Contributions
 I would love if you can contribute to this project, either by adding features or [resolving|reporting] issues or in any other form. One and all are welcome to contribute in every way they can, keep coding and have fun. 
